@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-database-partitioning",
+    "description": "VICIdial Database Partitioning for High-Volume Call Centers",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "database",
+        "partitioning"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-database-partitioning/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialDatabasePartitioning\\": "src/"
+        }
+    }
+}
